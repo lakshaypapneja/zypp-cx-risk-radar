@@ -1,0 +1,151 @@
+{
+  "themes": [
+    {
+      "key": "vehicle_sos",
+      "label": "Vehicle Maintenance, Breakdowns & Slow SOS",
+      "short_label": "Breakdowns & SOS Support",
+      "fleet_impact": "Direct scooter downtime (1–3 days/incident); breaks Blinkit/Zomato SLA & rider earnings.",
+      "app_low_star_count": 89,
+      "app_one_star_count": 87,
+      "hub_primary_count": 6,
+      "quotes": [
+        {
+          "author": "Pilot #51200A",
+          "channel": "Play Store (2026-11-26 · v9.5.0)",
+          "rating": 1,
+          "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+        },
+        {
+          "author": "Pilot #8C5429",
+          "channel": "Play Store (2026-11-13 · v9.4.1)",
+          "rating": 1,
+          "text": "The service of the company is very poor and even the agents are not paying any attention to our problem. We were giving complaint in the application by saying that our car has stopped but they are not giving any reply. They said send the video, I have sent the video but still there is no response. This is such a poor system of the company."
+        },
+        {
+          "author": "Maps User #586057",
+          "channel": "Hub Audit (Gurgaon · 122018)",
+          "rating": 1,
+          "text": "Brake pad and rear tyre replacement took 2 days; lost two full Blinkit shift days."
+        }
+      ]
+    },
+    {
+      "key": "wallet_deposit",
+      "label": "Wallet, Billing & Deposit Refund Disputes",
+      "short_label": "Wallet & Deposit Disputes",
+      "fleet_impact": "High rider churn & trust loss; riders abandon vehicles or stop renewing weekly rentals.",
+      "app_low_star_count": 51,
+      "app_one_star_count": 49,
+      "hub_primary_count": 7,
+      "quotes": [
+        {
+          "author": "Pilot #0DFCC5",
+          "channel": "Play Store (2026-11-19 · v9.4.5)",
+          "rating": 1,
+          "text": "I was booked a scooty after reaching their hub and found the condition of their scooty's was so bad and the allotted one was in that bad condition they said we are cancelling the booking as it was not rideable after that they are saying to book again if you are lucky you will get a good one. for that reason I changed the mind and finalized that I will take the refund it's alrea…"
+        },
+        {
+          "author": "Pilot #93EA58",
+          "channel": "Play Store (2026-09-30 · v9.2.5)",
+          "rating": 1,
+          "text": "Never use the zeep service. They do not return the deposit properly. They promise to refund ₹500, but after returning the vehicle, they deduct money for one reason or another. This is a very bad service and definitely not recommended. Even from the ₹500 deposit, they add some kind of charge and don’t return the full amount. So, if you are planning to rent a Jeep, I would sugges…"
+        },
+        {
+          "author": "Maps User #6BF1E2",
+          "channel": "Hub Audit (Gurgaon · 122001)",
+          "rating": 1,
+          "text": "Security deposit refund took over 3 weeks after scooter return; hub staff asked to raise ticket in app only."
+        }
+      ]
+    },
+    {
+      "key": "hub_staff",
+      "label": "Hub Staff Friction & Vehicle Handover Delays",
+      "short_label": "Hub Ops & Staff Friction",
+      "fleet_impact": "New riders leave before allotment; poor hub NPS spreads fast in local rider WhatsApp groups.",
+      "app_low_star_count": 35,
+      "app_one_star_count": 32,
+      "hub_primary_count": 5,
+      "quotes": [
+        {
+          "author": "Pilot #51200A",
+          "channel": "Play Store (2026-11-26 · v9.5.0)",
+          "rating": 1,
+          "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+        },
+        {
+          "author": "Pilot #0DFCC5",
+          "channel": "Play Store (2026-11-19 · v9.4.5)",
+          "rating": 1,
+          "text": "I was booked a scooty after reaching their hub and found the condition of their scooty's was so bad and the allotted one was in that bad condition they said we are cancelling the booking as it was not rideable after that they are saying to book again if you are lucky you will get a good one. for that reason I changed the mind and finalized that I will take the refund it's alrea…"
+        },
+        {
+          "author": "Maps User #265C40",
+          "channel": "Hub Audit (Gurgaon · 122017)",
+          "rating": 1,
+          "text": "Pin on Google Maps leads to old warehouse lane; waited 2 hours for KYC scooter handover."
+        }
+      ]
+    },
+    {
+      "key": "battery_swap",
+      "label": "Battery Swap Queues, Empty Stations & Range Drop",
+      "short_label": "Battery Swap & Range",
+      "fleet_impact": "20–45 min lost per shift per rider; lowers daily deliveries & drives switch back to petrol.",
+      "app_low_star_count": 26,
+      "app_one_star_count": 25,
+      "hub_primary_count": 10,
+      "quotes": [
+        {
+          "author": "Pilot #51200A",
+          "channel": "Play Store (2026-11-26 · v9.5.0)",
+          "rating": 1,
+          "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+        },
+        {
+          "author": "Pilot #93EA58",
+          "channel": "Play Store (2026-09-30 · v9.2.5)",
+          "rating": 1,
+          "text": "Never use the zeep service. They do not return the deposit properly. They promise to refund ₹500, but after returning the vehicle, they deduct money for one reason or another. This is a very bad service and definitely not recommended. Even from the ₹500 deposit, they add some kind of charge and don’t return the full amount. So, if you are planning to rent a Jeep, I would sugges…"
+        },
+        {
+          "author": "Maps User #A5AB59",
+          "channel": "Hub Audit (Gurgaon · 122015)",
+          "rating": 1,
+          "text": "Evening peak hour 7–9 PM battery swap queue takes 35 minutes; half the batteries show 75% max."
+        }
+      ]
+    },
+    {
+      "key": "app_kyc_otp",
+      "label": "App Crashes, OTP/Login & DigiLocker KYC Failures",
+      "short_label": "App, OTP & KYC Friction",
+      "fleet_impact": "Blocks day-1 onboarding & mid-shift SOS/renewal; increases CAC and idle scooter hours.",
+      "app_low_star_count": 7,
+      "app_one_star_count": 5,
+      "hub_primary_count": 2,
+      "quotes": [
+        {
+          "author": "Pilot #50F83F",
+          "channel": "Play Store (2026-12-01 · v9.5.3)",
+          "rating": 1,
+          "text": "The exact error message: \"Zypp pilot app collects location data to scan nearby Bluetooth devices and locate nearby RSA hubs for issue resolution even when the app is in the background.\" The Infinite Loop : Tapping \"No\": the application closes automatically. Tapping \"Yes\": If the user agrees, the app does not trigger the standard native Android location permission dialog. Instea…"
+        },
+        {
+          "author": "Pilot #EC346B",
+          "channel": "Play Store (2026-10-18 · vUnknown)",
+          "rating": 1,
+          "text": "descriminative!! services are available in hyderbad with no option to choose telugu as language, but thave hindi, Kannada,Marathi. states whr political agenda of language they implemented but not to support users or customers why I need to register and provide all kyc with permissions to location, call activity, contacts to know the rental plans.website redirected to app, app a…"
+        },
+        {
+          "author": "Maps User #EA6216",
+          "channel": "Hub Audit (Delhi · 110008)",
+          "rating": 1,
+          "text": "DigiLocker KYC got stuck twice; staff had to manually escalate to backend."
+        }
+      ]
+    }
+  ],
+  "playstore_source": "live",
+  "hubs_source": "sample"
+}

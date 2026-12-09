@@ -1,0 +1,1969 @@
+{
+  "data_source": "live",
+  "app_id": "com.zyppdelivery",
+  "app_title": "Zypp-EVs for Rental & Delivery",
+  "developer": "BycyShare Technologies Pvt. Ltd.",
+  "store_score": 4.63,
+  "store_ratings_total": 84262,
+  "store_reviews_total": 21973,
+  "installs": "1,000,000+",
+  "current_version": "9.5.5",
+  "updated_ts": 1796336327,
+  "sample_size": 800,
+  "sample_avg_rating": 4.01,
+  "one_star_count": 179,
+  "one_star_share_pct": 22.4,
+  "low_star_count": 188,
+  "low_star_share_pct": 23.5,
+  "star_distribution": {
+    "1": 179,
+    "2": 9,
+    "3": 11,
+    "4": 24,
+    "5": 577
+  },
+  "monthly_trend": [
+    {
+      "month": "2026-09",
+      "avg_rating": 3.43,
+      "count": 28,
+      "one_star_pct": 35.7,
+      "dominant_version": "9.2.5"
+    },
+    {
+      "month": "2026-10",
+      "avg_rating": 4.1,
+      "count": 436,
+      "one_star_pct": 20.4,
+      "dominant_version": "9.2.5"
+    },
+    {
+      "month": "2026-11",
+      "avg_rating": 3.84,
+      "count": 259,
+      "one_star_pct": 26.3,
+      "dominant_version": "9.4.1"
+    },
+    {
+      "month": "2026-12",
+      "avg_rating": 4.31,
+      "count": 77,
+      "one_star_pct": 15.6,
+      "dominant_version": "9.5.3"
+    }
+  ],
+  "version_stats": [
+    {
+      "version": "9.2.5",
+      "count": 103,
+      "avg_rating": 4.09,
+      "one_star_pct": 20.4
+    },
+    {
+      "version": "9.5.3",
+      "count": 89,
+      "avg_rating": 4.48,
+      "one_star_pct": 11.2
+    },
+    {
+      "version": "9.3.9",
+      "count": 85,
+      "avg_rating": 4.07,
+      "one_star_pct": 21.2
+    },
+    {
+      "version": "9.3.5",
+      "count": 85,
+      "avg_rating": 4.16,
+      "one_star_pct": 17.6
+    },
+    {
+      "version": "9.3.2",
+      "count": 75,
+      "avg_rating": 4.35,
+      "one_star_pct": 16.0
+    },
+    {
+      "version": "9.2.6",
+      "count": 69,
+      "avg_rating": 4.36,
+      "one_star_pct": 13.0
+    },
+    {
+      "version": "9.4.1",
+      "count": 54,
+      "avg_rating": 3.31,
+      "one_star_pct": 35.2
+    },
+    {
+      "version": "9.5.0",
+      "count": 42,
+      "avg_rating": 4.26,
+      "one_star_pct": 16.7
+    },
+    {
+      "version": "9.4.5",
+      "count": 31,
+      "avg_rating": 4.03,
+      "one_star_pct": 22.6
+    },
+    {
+      "version": "9.3.0",
+      "count": 28,
+      "avg_rating": 3.54,
+      "one_star_pct": 35.7
+    }
+  ],
+  "themes": [
+    {
+      "key": "vehicle_sos",
+      "label": "Vehicle Maintenance, Breakdowns & Slow SOS",
+      "short_label": "Breakdowns & SOS Support",
+      "fleet_impact": "Direct scooter downtime (1–3 days/incident); breaks Blinkit/Zomato SLA & rider earnings.",
+      "low_star_mentions": 89,
+      "one_star_mentions": 87,
+      "pct_of_low_star": 47.3,
+      "top_quotes": [
+        {
+          "id": "PS-0128",
+          "author": "Pilot #51200A",
+          "rating": 1,
+          "date": "2026-11-26",
+          "version": "9.5.0",
+          "thumbs_up": 6,
+          "themes": [
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+        },
+        {
+          "id": "PS-0240",
+          "author": "Pilot #8C5429",
+          "rating": 1,
+          "date": "2026-11-13",
+          "version": "9.4.1",
+          "thumbs_up": 4,
+          "themes": [
+            "vehicle_sos"
+          ],
+          "text": "The service of the company is very poor and even the agents are not paying any attention to our problem. We were giving complaint in the application by saying that our car has stopped but they are not giving any reply. They said send the video, I have sent the video but still there is no response. This is such a poor system of the company."
+        },
+        {
+          "id": "PS-0194",
+          "author": "Pilot #0DFCC5",
+          "rating": 1,
+          "date": "2026-11-19",
+          "version": "9.4.5",
+          "thumbs_up": 3,
+          "themes": [
+            "wallet_deposit",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "I was booked a scooty after reaching their hub and found the condition of their scooty's was so bad and the allotted one was in that bad condition they said we are cancelling the booking as it was not rideable after that they are saying to book again if you are lucky you will get a good one. for that reason I changed the mind and finalized that I will take the refund it's alrea…"
+        },
+        {
+          "id": "PS-0797",
+          "author": "Pilot #708BCB",
+          "rating": 1,
+          "date": "2026-09-29",
+          "version": "9.2.2",
+          "thumbs_up": 3,
+          "themes": [
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Very bad experience with Zypp. My vehicle got punctured, I got it repaired, and the same night it got punctured again. When I raised an SOS request, the app asked me to recharge even though my recharge had already expired and I no longer wanted to continue using the vehicle. I asked the TL to arrange a Porter pickup, but he told me to wait 5–6 hours or even a full day. It has a…"
+        }
+      ]
+    },
+    {
+      "key": "wallet_deposit",
+      "label": "Wallet, Billing & Deposit Refund Disputes",
+      "short_label": "Wallet & Deposit Disputes",
+      "fleet_impact": "High rider churn & trust loss; riders abandon vehicles or stop renewing weekly rentals.",
+      "low_star_mentions": 51,
+      "one_star_mentions": 49,
+      "pct_of_low_star": 27.1,
+      "top_quotes": [
+        {
+          "id": "PS-0194",
+          "author": "Pilot #0DFCC5",
+          "rating": 1,
+          "date": "2026-11-19",
+          "version": "9.4.5",
+          "thumbs_up": 3,
+          "themes": [
+            "wallet_deposit",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "I was booked a scooty after reaching their hub and found the condition of their scooty's was so bad and the allotted one was in that bad condition they said we are cancelling the booking as it was not rideable after that they are saying to book again if you are lucky you will get a good one. for that reason I changed the mind and finalized that I will take the refund it's alrea…"
+        },
+        {
+          "id": "PS-0773",
+          "author": "Pilot #93EA58",
+          "rating": 1,
+          "date": "2026-09-30",
+          "version": "9.2.5",
+          "thumbs_up": 2,
+          "themes": [
+            "wallet_deposit",
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Never use the zeep service. They do not return the deposit properly. They promise to refund ₹500, but after returning the vehicle, they deduct money for one reason or another. This is a very bad service and definitely not recommended. Even from the ₹500 deposit, they add some kind of charge and don’t return the full amount. So, if you are planning to rent a Jeep, I would sugges…"
+        },
+        {
+          "id": "PS-0582",
+          "author": "Pilot #6BD967",
+          "rating": 1,
+          "date": "2026-10-14",
+          "version": "9.3.0",
+          "thumbs_up": 1,
+          "themes": [
+            "wallet_deposit",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Scam, please take only new bike, if they give old or used bike means slowly problems will come out and they asking for money for that repairs. While I taking bike, in the doddanakudi beside government school hub I went, they said if you pay 5500rs (bike taken time new bike cost in March 2026). The new bikes are not there, so the person they convince me and gave old bike said it…"
+        },
+        {
+          "id": "PS-0586",
+          "author": "Pilot #96A850",
+          "rating": 1,
+          "date": "2026-10-14",
+          "version": "9.3.0",
+          "thumbs_up": 1,
+          "themes": [
+            "wallet_deposit",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Very Bad Service centre. when I going to hub there is no available any time Lx3.0 spears part. when one light bulb fuse they're security told first raise a ticket and come after 3days. crazy service"
+        }
+      ]
+    },
+    {
+      "key": "hub_staff",
+      "label": "Hub Staff Friction & Vehicle Handover Delays",
+      "short_label": "Hub Ops & Staff Friction",
+      "fleet_impact": "New riders leave before allotment; poor hub NPS spreads fast in local rider WhatsApp groups.",
+      "low_star_mentions": 35,
+      "one_star_mentions": 32,
+      "pct_of_low_star": 18.6,
+      "top_quotes": [
+        {
+          "id": "PS-0128",
+          "author": "Pilot #51200A",
+          "rating": 1,
+          "date": "2026-11-26",
+          "version": "9.5.0",
+          "thumbs_up": 6,
+          "themes": [
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+        },
+        {
+          "id": "PS-0194",
+          "author": "Pilot #0DFCC5",
+          "rating": 1,
+          "date": "2026-11-19",
+          "version": "9.4.5",
+          "thumbs_up": 3,
+          "themes": [
+            "wallet_deposit",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "I was booked a scooty after reaching their hub and found the condition of their scooty's was so bad and the allotted one was in that bad condition they said we are cancelling the booking as it was not rideable after that they are saying to book again if you are lucky you will get a good one. for that reason I changed the mind and finalized that I will take the refund it's alrea…"
+        },
+        {
+          "id": "PS-0797",
+          "author": "Pilot #708BCB",
+          "rating": 1,
+          "date": "2026-09-29",
+          "version": "9.2.2",
+          "thumbs_up": 3,
+          "themes": [
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Very bad experience with Zypp. My vehicle got punctured, I got it repaired, and the same night it got punctured again. When I raised an SOS request, the app asked me to recharge even though my recharge had already expired and I no longer wanted to continue using the vehicle. I asked the TL to arrange a Porter pickup, but he told me to wait 5–6 hours or even a full day. It has a…"
+        },
+        {
+          "id": "PS-0773",
+          "author": "Pilot #93EA58",
+          "rating": 1,
+          "date": "2026-09-30",
+          "version": "9.2.5",
+          "thumbs_up": 2,
+          "themes": [
+            "wallet_deposit",
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Never use the zeep service. They do not return the deposit properly. They promise to refund ₹500, but after returning the vehicle, they deduct money for one reason or another. This is a very bad service and definitely not recommended. Even from the ₹500 deposit, they add some kind of charge and don’t return the full amount. So, if you are planning to rent a Jeep, I would sugges…"
+        }
+      ]
+    },
+    {
+      "key": "battery_swap",
+      "label": "Battery Swap Queues, Empty Stations & Range Drop",
+      "short_label": "Battery Swap & Range",
+      "fleet_impact": "20–45 min lost per shift per rider; lowers daily deliveries & drives switch back to petrol.",
+      "low_star_mentions": 26,
+      "one_star_mentions": 25,
+      "pct_of_low_star": 13.8,
+      "top_quotes": [
+        {
+          "id": "PS-0128",
+          "author": "Pilot #51200A",
+          "rating": 1,
+          "date": "2026-11-26",
+          "version": "9.5.0",
+          "thumbs_up": 6,
+          "themes": [
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+        },
+        {
+          "id": "PS-0773",
+          "author": "Pilot #93EA58",
+          "rating": 1,
+          "date": "2026-09-30",
+          "version": "9.2.5",
+          "thumbs_up": 2,
+          "themes": [
+            "wallet_deposit",
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "Never use the zeep service. They do not return the deposit properly. They promise to refund ₹500, but after returning the vehicle, they deduct money for one reason or another. This is a very bad service and definitely not recommended. Even from the ₹500 deposit, they add some kind of charge and don’t return the full amount. So, if you are planning to rent a Jeep, I would sugges…"
+        },
+        {
+          "id": "PS-0108",
+          "author": "Pilot #064D9B",
+          "rating": 1,
+          "date": "2026-11-28",
+          "version": "9.5.3",
+          "thumbs_up": 1,
+          "themes": [
+            "battery_swap"
+          ],
+          "text": "Battery swapping stations are available at very few locations. Even when I reach a battery station, batteries are often unavailable. This wastes a lot of time and causes inconvenience. Please increase the number of battery stations and ensure battery availability. Overall, it has been a very bad experience."
+        },
+        {
+          "id": "PS-0065",
+          "author": "Pilot #DE9423",
+          "rating": 1,
+          "date": "2026-12-02",
+          "version": "Unknown",
+          "thumbs_up": 0,
+          "themes": [
+            "wallet_deposit",
+            "battery_swap",
+            "vehicle_sos",
+            "hub_staff"
+          ],
+          "text": "bahut ghatiya service hai aapka mene kl liye aur mujse bola gya km se km aik bar bettry full charge lgana pr 60 km 70 km chlta hai mene kl jakr lekr aaya scoty 2200 kuch rupes diya id me phir lekr aaya (1st Jab me sector noida 141 hub pr pucha to time tha 2:45 pr bola gya gurd entry krwa lo wait karo lunch time hai phir entry karwane ke mujhe 20 bahr khra phir kaha gya andr aao…"
+        }
+      ]
+    },
+    {
+      "key": "app_kyc_otp",
+      "label": "App Crashes, OTP/Login & DigiLocker KYC Failures",
+      "short_label": "App, OTP & KYC Friction",
+      "fleet_impact": "Blocks day-1 onboarding & mid-shift SOS/renewal; increases CAC and idle scooter hours.",
+      "low_star_mentions": 7,
+      "one_star_mentions": 5,
+      "pct_of_low_star": 3.7,
+      "top_quotes": [
+        {
+          "id": "PS-0076",
+          "author": "Pilot #50F83F",
+          "rating": 1,
+          "date": "2026-12-01",
+          "version": "9.5.3",
+          "thumbs_up": 1,
+          "themes": [
+            "app_kyc_otp"
+          ],
+          "text": "The exact error message: \"Zypp pilot app collects location data to scan nearby Bluetooth devices and locate nearby RSA hubs for issue resolution even when the app is in the background.\" The Infinite Loop : Tapping \"No\": the application closes automatically. Tapping \"Yes\": If the user agrees, the app does not trigger the standard native Android location permission dialog. Instea…"
+        },
+        {
+          "id": "PS-0521",
+          "author": "Pilot #EC346B",
+          "rating": 1,
+          "date": "2026-10-18",
+          "version": "Unknown",
+          "thumbs_up": 0,
+          "themes": [
+            "app_kyc_otp",
+            "vehicle_sos"
+          ],
+          "text": "descriminative!! services are available in hyderbad with no option to choose telugu as language, but thave hindi, Kannada,Marathi. states whr political agenda of language they implemented but not to support users or customers why I need to register and provide all kyc with permissions to location, call activity, contacts to know the rental plans.website redirected to app, app a…"
+        },
+        {
+          "id": "PS-0192",
+          "author": "Pilot #FDCD9F",
+          "rating": 1,
+          "date": "2026-11-20",
+          "version": "Unknown",
+          "thumbs_up": 0,
+          "themes": [
+            "app_kyc_otp",
+            "vehicle_sos"
+          ],
+          "text": "i downloaded the application for renting a bike for personal use but the app is not going ahead without contact share permission that is insane. What if someone doesn't want you to give contact information of their mobile phones.. need to improve"
+        },
+        {
+          "id": "PS-0404",
+          "author": "Pilot #A2EA29",
+          "rating": 2,
+          "date": "2026-10-25",
+          "version": "9.3.5",
+          "thumbs_up": 0,
+          "themes": [
+            "wallet_deposit",
+            "app_kyc_otp",
+            "hub_staff"
+          ],
+          "text": "sir mera kaam update nhi kiya ja raha mujhe daily wallet reacharge karna pad raha he aap se guzarish he ki mera kaam update kare or TL se koi help nhi mil rahi mujhe me guzarish karta hu ki jald se jald mera kaam update kiya jaye thank you"
+        }
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "id": "PS-0128",
+      "author": "Pilot #51200A",
+      "rating": 1,
+      "date": "2026-11-26",
+      "version": "9.5.0",
+      "thumbs_up": 6,
+      "themes": [
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "everything is perfect good service. But mostly battery is unavailable. if you need one battery 🔋 waiting minimum 1 hour at station. long wait time Why ?? please don't rent this bike. battery unavailable"
+    },
+    {
+      "id": "PS-0240",
+      "author": "Pilot #8C5429",
+      "rating": 1,
+      "date": "2026-11-13",
+      "version": "9.4.1",
+      "thumbs_up": 4,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "The service of the company is very poor and even the agents are not paying any attention to our problem. We were giving complaint in the application by saying that our car has stopped but they are not giving any reply. They said send the video, I have sent the video but still there is no response. This is such a poor system of the company."
+    },
+    {
+      "id": "PS-0231",
+      "author": "Pilot #0D84B6",
+      "rating": 1,
+      "date": "2026-11-16",
+      "version": "9.4.1",
+      "thumbs_up": 4,
+      "themes": [
+        "other"
+      ],
+      "text": "vickle not good conditions"
+    },
+    {
+      "id": "PS-0194",
+      "author": "Pilot #0DFCC5",
+      "rating": 1,
+      "date": "2026-11-19",
+      "version": "9.4.5",
+      "thumbs_up": 3,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "I was booked a scooty after reaching their hub and found the condition of their scooty's was so bad and the allotted one was in that bad condition they said we are cancelling the booking as it was not rideable after that they are saying to book again if you are lucky you will get a good one. for that reason I changed the mind and finalized that I will take the refund it's alrea…"
+    },
+    {
+      "id": "PS-0797",
+      "author": "Pilot #708BCB",
+      "rating": 1,
+      "date": "2026-09-29",
+      "version": "9.2.2",
+      "thumbs_up": 3,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Very bad experience with Zypp. My vehicle got punctured, I got it repaired, and the same night it got punctured again. When I raised an SOS request, the app asked me to recharge even though my recharge had already expired and I no longer wanted to continue using the vehicle. I asked the TL to arrange a Porter pickup, but he told me to wait 5–6 hours or even a full day. It has a…"
+    },
+    {
+      "id": "PS-0773",
+      "author": "Pilot #93EA58",
+      "rating": 1,
+      "date": "2026-09-30",
+      "version": "9.2.5",
+      "thumbs_up": 2,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Never use the zeep service. They do not return the deposit properly. They promise to refund ₹500, but after returning the vehicle, they deduct money for one reason or another. This is a very bad service and definitely not recommended. Even from the ₹500 deposit, they add some kind of charge and don’t return the full amount. So, if you are planning to rent a Jeep, I would sugges…"
+    },
+    {
+      "id": "PS-0123",
+      "author": "Pilot #240442",
+      "rating": 1,
+      "date": "2026-11-27",
+      "version": "9.5.0",
+      "thumbs_up": 2,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "maine bike jama kar di hai fir bhi 2 hafto ka extra rent laga diya hai zypp walo ne abhi account minus me bata raha hai bahut hi poor service hai inki"
+    },
+    {
+      "id": "PS-0076",
+      "author": "Pilot #50F83F",
+      "rating": 1,
+      "date": "2026-12-01",
+      "version": "9.5.3",
+      "thumbs_up": 1,
+      "themes": [
+        "app_kyc_otp"
+      ],
+      "text": "The exact error message: \"Zypp pilot app collects location data to scan nearby Bluetooth devices and locate nearby RSA hubs for issue resolution even when the app is in the background.\" The Infinite Loop : Tapping \"No\": the application closes automatically. Tapping \"Yes\": If the user agrees, the app does not trigger the standard native Android location permission dialog. Instea…"
+    },
+    {
+      "id": "PS-0582",
+      "author": "Pilot #6BD967",
+      "rating": 1,
+      "date": "2026-10-14",
+      "version": "9.3.0",
+      "thumbs_up": 1,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Scam, please take only new bike, if they give old or used bike means slowly problems will come out and they asking for money for that repairs. While I taking bike, in the doddanakudi beside government school hub I went, they said if you pay 5500rs (bike taken time new bike cost in March 2026). The new bikes are not there, so the person they convince me and gave old bike said it…"
+    },
+    {
+      "id": "PS-0108",
+      "author": "Pilot #064D9B",
+      "rating": 1,
+      "date": "2026-11-28",
+      "version": "9.5.3",
+      "thumbs_up": 1,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "Battery swapping stations are available at very few locations. Even when I reach a battery station, batteries are often unavailable. This wastes a lot of time and causes inconvenience. Please increase the number of battery stations and ensure battery availability. Overall, it has been a very bad experience."
+    },
+    {
+      "id": "PS-0586",
+      "author": "Pilot #96A850",
+      "rating": 1,
+      "date": "2026-10-14",
+      "version": "9.3.0",
+      "thumbs_up": 1,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Very Bad Service centre. when I going to hub there is no available any time Lx3.0 spears part. when one light bulb fuse they're security told first raise a ticket and come after 3days. crazy service"
+    },
+    {
+      "id": "PS-0145",
+      "author": "Pilot #76E931",
+      "rating": 1,
+      "date": "2026-11-26",
+      "version": "9.5.0",
+      "thumbs_up": 1,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "worst service they mislead you i don't recommend this service.there is no proper response from the team leader and technicians ,all they want reacharge money that's all."
+    },
+    {
+      "id": "PS-0065",
+      "author": "Pilot #DE9423",
+      "rating": 1,
+      "date": "2026-12-02",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "bahut ghatiya service hai aapka mene kl liye aur mujse bola gya km se km aik bar bettry full charge lgana pr 60 km 70 km chlta hai mene kl jakr lekr aaya scoty 2200 kuch rupes diya id me phir lekr aaya (1st Jab me sector noida 141 hub pr pucha to time tha 2:45 pr bola gya gurd entry krwa lo wait karo lunch time hai phir entry karwane ke mujhe 20 bahr khra phir kaha gya andr aao…"
+    },
+    {
+      "id": "PS-0109",
+      "author": "Pilot #797E22",
+      "rating": 1,
+      "date": "2026-11-28",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "third class system zomato se payment jakr do week ho gaya pahle 3056 par TDS cut hua fir 4812 TDS CUT hua total amount jab account me credit hua tab wo 7869 amount tha yani ek amount do bar TDS CUT HUA or to or 921rs bhi kam aaya account me ab inke wallet me -49rs dikh re ha hai wo bhi TDS KA jab zomato se 8790 ka amount zyppy ko transfer hua hai to three times TDS CUT kar ne k…"
+    },
+    {
+      "id": "PS-0160",
+      "author": "Pilot #3298A1",
+      "rating": 1,
+      "date": "2026-11-24",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "My wallet has gone into maintenance—on what basis? I returned the vehicle yesterday, so how did it go into maintenance? Next time I go to get a vehicle, you will say to pay the old dues first, just like I paid last time. Does our money come easily/for free? How long will you run things your own way? Even the ₹4,000 deposit money isn't being returned. मेरा वॉलेट 'घाटे' मोड में च…"
+    },
+    {
+      "id": "PS-0184",
+      "author": "Pilot #FC7529",
+      "rating": 1,
+      "date": "2026-11-22",
+      "version": "9.4.7",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "My electric scooter has not been working since 20 November, but the company continues deducting daily rent from my wallet. Since 8 AM on 20 November, I have repeatedly contacted the team leader and manager and emailed the Grievance and Nodal Managers, but received no resolution. Since the scooter cannot be driven, I cannot take it to the repair hub. The company has also failed …"
+    },
+    {
+      "id": "PS-0219",
+      "author": "Pilot #420F0D",
+      "rating": 1,
+      "date": "2026-11-17",
+      "version": "9.0.9",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "⭐ Zyyp Electric Scooter की बेहद खराब सर्विस और अनुभव! मेरा Zyyp Electric Scooter के साथ अनुभव बहुत ही खराब रहा है। इसकी सर्विस संतोषजनक नहीं है। गाड़ी की परफॉर्मेंस उम्मीद से काफी कम है और कंपनी की तरफ से ग्राहकों की समस्याओं का सही समाधान भी नहीं मिलता। ग्राहकों का समय और पैसा दोनों बर्बाद होते हैं। कंपनी को अपनी सर्विस और ग्राहक सहायता में सुधार करना चाहिए। मेरी रेटिंग: ⭐ 1/5…"
+    },
+    {
+      "id": "PS-0226",
+      "author": "Pilot #6971C9",
+      "rating": 1,
+      "date": "2026-11-17",
+      "version": "9.4.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "⭐☆☆☆☆ Zypp की सर्विस से मैं बिल्कुल भी संतुष्ट नहीं हूँ। मेरा अनुभव बेहद निराशाजनक रहा है। कंपनी ग्राहकों की समस्याओं को गंभीरता से नहीं लेती और शिकायत करने के बाद भी सही समाधान नहीं मिलता। कस्टमर सपोर्ट भी उम्मीद के मुताबिक नहीं है। कंपनी को सिर्फ अपना बिजनेस नहीं, बल्कि ग्राहकों की परेशानी और उनकी संतुष्टि पर भी ध्यान देना चाहिए। ऐसी सर्विस से ग्राहकों का भरोसा कम होता है। मै…"
+    },
+    {
+      "id": "PS-0244",
+      "author": "Pilot #7CB683",
+      "rating": 1,
+      "date": "2026-11-12",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "had an extremely disappointing experience with Zypp. The service was absolutely pathetic, and the overall experience was frustrating from start to finish. Poor customer support, lack of proper response, and no accountability for resolving issues. A service provider should value its customers, but my experience with Zypp was completely the opposite. Very unprofessional service a…"
+    },
+    {
+      "id": "PS-0280",
+      "author": "Pilot #D85BE8",
+      "rating": 1,
+      "date": "2026-11-05",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "worst worst worst bike I ever rented don't buy this bike for rent and they will never ever call you if yu have any problem and waiting time for to take a rent bike is around 2 days and they don't even check whether the bike is in working condition or not and if any problem we have we should wait 1 or 2 day and we need to pay the rent also whether the bike is working or not they…"
+    },
+    {
+      "id": "PS-0521",
+      "author": "Pilot #EC346B",
+      "rating": 1,
+      "date": "2026-10-18",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "app_kyc_otp",
+        "vehicle_sos"
+      ],
+      "text": "descriminative!! services are available in hyderbad with no option to choose telugu as language, but thave hindi, Kannada,Marathi. states whr political agenda of language they implemented but not to support users or customers why I need to register and provide all kyc with permissions to location, call activity, contacts to know the rental plans.website redirected to app, app a…"
+    },
+    {
+      "id": "PS-0575",
+      "author": "Pilot #233171",
+      "rating": 1,
+      "date": "2026-10-15",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Bahot hi ghatiya type ka ev scooty hai toota foota de dete hai rider ko aur complaint karo to zypp wale bolte hai tumne ye part toda hai iska panalty lagega team leader manager sab bahot hi battmizi se baat karte hai maine khud 2 month rent pe liye the banglore me jab recharge karne ka time ata hai baar baar call karke recharge karne ko bolenge recharge hua phir koi nahi puchta…"
+    },
+    {
+      "id": "PS-0592",
+      "author": "Pilot #DC80D2",
+      "rating": 1,
+      "date": "2026-10-14",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "maine zypp support main baat kari hai abhi record bhi hai zypp ne bola tha kuch presani hoti hai to rent maff hota hai mare zomato id attach hai connaught place main buhuth dikat hoi hai network problem chal rahi thi 9 aur 10 tarik Oct ki kaam nhi ho raha tha company ne ismain koi action nhi liya rider presan hoa 20 July ko bhi yahi seen tha zypp support ne uss time koi action …"
+    },
+    {
+      "id": "PS-0618",
+      "author": "Pilot #6D98DB",
+      "rating": 1,
+      "date": "2026-10-12",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "froud karte hai yaar pahle Se tuta huaa chiz aapke naam kar ke penalty kat leta hai Mera sath mein bhi Aisa hua Hai jo jo chij pahle se tuta hua tha penalty uska bhi Kat liya yah bolkar ki Ham to rahe hain isliye mera kehana mat lena vo sahi hoga mera bohoot nuksan huaa hai our mera bank account badalkar jitne Jo refund hone wala tha zypp khud Rakh liya aap log leke galti mat k…"
+    },
+    {
+      "id": "PS-0647",
+      "author": "Pilot #02F408",
+      "rating": 1,
+      "date": "2026-10-08",
+      "version": "9.2.6",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Very poor service and rider support. My vehicle has been having serious issues since 28th September and keeps stopping while riding. I informed the TL/DL and shared photos and voice recordings as proof, but still no proper solution. I lost almost one week’s rent, and my wallet is also showing a negative balance. Zypp seems more focused on collecting rent than solving riders’ pr…"
+    },
+    {
+      "id": "PS-0710",
+      "author": "Pilot #3A8A38",
+      "rating": 1,
+      "date": "2026-10-04",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Very disappointing experience with the battery swapping service. I rented a zypp scooter expecting a smooth and reliable battery-swapping facility, but SUN Mobility often does not have batteries available when I visit for a swap.This causes unnecessary waiting and makes it difficult to use the scooter for daily work. zypp should seriously improve the availability and management…"
+    },
+    {
+      "id": "PS-0462",
+      "author": "Pilot #3DE959",
+      "rating": 1,
+      "date": "2026-10-21",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos"
+      ],
+      "text": "Faltu bekar company hai koi service nahi hai iski proper charging station hai inlog ka me tempo me karta hu charging agar unlog ke pass se nahi hui tabhi bhi rent lete hi hai kuch bhi ho ye log apna rent nahi chodte chahe gadi kharab ho ya charge na ho inlog ke employes bhi kharabh hai koi sunwai nahi hai please agar koi bhi yaha kaam karne ki sochra hai galti se bhi maat karna"
+    },
+    {
+      "id": "PS-0536",
+      "author": "Pilot #7D03CC",
+      "rating": 1,
+      "date": "2026-10-17",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "rent par kharab bike de dete h lekr jate hi agle din sadak pr khadi ho gyi iske wajah se rapido customer mujhe gali dekr gaya h..ye khud kharab gadi dete h aur jb road pr khadi ho jati h to paise kat lete h 200 sharm nhi ata h inko ghatiya service dete h aur jab mai gaya tha scooty rent pr lene 4 hours me kharab gadi ko temperory banakr pakda diya inlogo ne 😡😡"
+    },
+    {
+      "id": "PS-0735",
+      "author": "Pilot #3C9F7F",
+      "rating": 1,
+      "date": "2026-10-03",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "Bhai koi mat lena kisi kam ki nhi hai ye serf apke pese hi barbad honge inka na to charging point milta hai na hi ye 7 day ka free bol kar par day ka 250 kat lete hai hai inka na to service man call uthatha hai scooty krab hone par na hi selles man koi response karta hi koi zypp mat lena"
+    },
+    {
+      "id": "PS-0335",
+      "author": "Pilot #495A08",
+      "rating": 1,
+      "date": "2026-11-01",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "vehicle breakdown 3days waiting not ready vehicle other vehicles not given pey the amount tl not responsible All vehicle problam,3300/RS amount vest morning rent paid 12pm vehicle problam rent amount not refunded or issues amount fist pay total veste not share the app please 00000/o"
+    },
+    {
+      "id": "PS-0637",
+      "author": "Pilot #564776",
+      "rating": 1,
+      "date": "2026-10-09",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "Bhaut bekar scooty hai isse jada bekar koi scooty nhi ye chalti kam kharab jada hoti hai or iski battry nhi milti ek battry ke liye 2,3, ghante kadha rehna padta hai sabhi bhaiyo se nivedan krta hu agr aap pasie kama chhate ho to isko mt lena koi or le lena pr zypp mt lena🙏🙏"
+    },
+    {
+      "id": "PS-0585",
+      "author": "Pilot #08D854",
+      "rating": 1,
+      "date": "2026-10-14",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "vehicle_sos"
+      ],
+      "text": "Jaipur mai service kharab hai. staaf bhi. aur service station bhi kharab rahte hai. lena mat pareshaan ho jaaoge. bahut hee gandi company hai. rent bhi jyada hai swrvucw Zero hai. better swap nah hoti. gaadi bhi acchi nahi kharabi aati hai har 2 din mai bakwas company hai"
+    },
+    {
+      "id": "PS-0230",
+      "author": "Pilot #B32AB7",
+      "rating": 1,
+      "date": "2026-11-16",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "vehicle_sos"
+      ],
+      "text": "im using zypp vehicle more than 1 years 6 month's plus still they're charging me 300 rent on old vehicle to new onboarding they're charging 260 per day now days it's hard to get battery some time you will not any battery if you ask my suggestion don't take this vehicle"
+    },
+    {
+      "id": "PS-0518",
+      "author": "Pilot #262823",
+      "rating": 1,
+      "date": "2026-10-19",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "I want to know you to inform that I have paid the penalty fund to your partner who have been came to collect my bike and after I paying them still my account is on the penalty so please remove the penalty so I can see by your bike and start working again please"
+    },
+    {
+      "id": "PS-0265",
+      "author": "Pilot #A10019",
+      "rating": 1,
+      "date": "2026-11-09",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "worst bro don't take this rental bike you will face more problems like your TL won't respond properly and your security deposit money will come lately , battery issue will be there like dummy batteries then you have to wait for 5-8hrs on station to swap it"
+    },
+    {
+      "id": "PS-0742",
+      "author": "Pilot #E987EE",
+      "rating": 1,
+      "date": "2026-10-02",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos"
+      ],
+      "text": "bohut bekar hain inki scooty,main 3400 deke 80 km range valhi thi na toh badiya se chali break bhi nahin lagta kahin bhi bund ho jati maina 2 din main hi vapish karh diya phir bhi inha mera ek bhi paisa refund nahin kiya ,bekar company bekar service"
+    },
+    {
+      "id": "PS-0192",
+      "author": "Pilot #FDCD9F",
+      "rating": 1,
+      "date": "2026-11-20",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "app_kyc_otp",
+        "vehicle_sos"
+      ],
+      "text": "i downloaded the application for renting a bike for personal use but the app is not going ahead without contact share permission that is insane. What if someone doesn't want you to give contact information of their mobile phones.. need to improve"
+    },
+    {
+      "id": "PS-0404",
+      "author": "Pilot #A2EA29",
+      "rating": 2,
+      "date": "2026-10-25",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "app_kyc_otp",
+        "hub_staff"
+      ],
+      "text": "sir mera kaam update nhi kiya ja raha mujhe daily wallet reacharge karna pad raha he aap se guzarish he ki mera kaam update kare or TL se koi help nhi mil rahi mujhe me guzarish karta hu ki jald se jald mera kaam update kiya jaye thank you"
+    },
+    {
+      "id": "PS-0243",
+      "author": "Pilot #412878",
+      "rating": 1,
+      "date": "2026-11-13",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "thik nhi hai scooty company wale Paisa jaldi nahin dete Hain 10 din hone ke bad bhi Paisa nahin aata Hai account mein aur complaint karo to ai baat karte hain isiliye is company ka Koi Na Le other company choice Karen"
+    },
+    {
+      "id": "PS-0403",
+      "author": "Pilot #22A886",
+      "rating": 1,
+      "date": "2026-10-25",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "worst company...... it's been 25 days they haven't returned my security deposit I tried to contact them everywhere via mail phone calls but there's no respond and specially no solution.... it feels like a fraud to me"
+    },
+    {
+      "id": "PS-0697",
+      "author": "Pilot #3939A6",
+      "rating": 1,
+      "date": "2026-10-05",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "no response worst company morning nunchi call cheste no response company ki sambandham unna vaallu review istunru nenu andariki request chestunna evvaru zypp vehicle rent ki teeskovaddu worst customer support thuuuu"
+    },
+    {
+      "id": "PS-0644",
+      "author": "Pilot #C0D255",
+      "rating": 1,
+      "date": "2026-10-08",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "gadi ko jama Karate Hain tab gadi ki checking tab customer ke samne nahin karte Hain customer se bol diya jata Hai ki aap per Koi penalty nahin lagegi aur bad mein penalty lagakar ke customer se paise Jahap jaate H"
+    },
+    {
+      "id": "PS-0012",
+      "author": "Pilot #87E9D4",
+      "rating": 1,
+      "date": "2026-12-06",
+      "version": "9.5.5",
+      "thumbs_up": 0,
+      "themes": [
+        "hub_staff"
+      ],
+      "text": "Worst experience of my life. for repairing, they are taking the whole and still deducting rent. The TL is not supportive, and the staff are rude. if have option to give 0 rating I will give them"
+    },
+    {
+      "id": "PS-0377",
+      "author": "Pilot #753A5E",
+      "rating": 1,
+      "date": "2026-10-28",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "bahut bura experience raha zypp ke sath bilkul fas gaya hu inki vehicle lekar 4000,5000 ka loss jhel chuka hu abhi 10 din hue hain abhi to aage dekho mujhe barbaad hi kr denge ye log"
+    },
+    {
+      "id": "PS-0276",
+      "author": "Pilot #4A64E2",
+      "rating": 1,
+      "date": "2026-11-06",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "after buy this company plan you regret 😔 don't 🫷🏻 buy this company EVs 🙏🏻❌❌🚫 Ye Ev lene ke baad bahot pastaoge very bad service only looting your money everyday. Do not buy.🙏🏻"
+    },
+    {
+      "id": "PS-0696",
+      "author": "Pilot #7396C3",
+      "rating": 1,
+      "date": "2026-10-05",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "bkar sit + sped... kamor kharab ho ja a ga vhi koi v mat low, or bkar bkar pnalti dal d ta hai 🤮, and joining fee 4800 but retun 1000 with extra pnalti, koi v mathlow vhi"
+    },
+    {
+      "id": "PS-0520",
+      "author": "Pilot #3478A5",
+      "rating": 1,
+      "date": "2026-10-18",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "sabe bakwas hai zypp paisa pura leta hai magar bike bakwas deta hai sabe kharabi iska hai sab bike main iska throttle problem hai Koi mat lo zypp ka a bike"
+    },
+    {
+      "id": "PS-0201",
+      "author": "Pilot #391F5C",
+      "rating": 1,
+      "date": "2026-11-19",
+      "version": "9.4.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "please don't take bike from zypp taking money but not giving bike good all bike are in bad condition please don't take and also staff behavior is not good"
+    },
+    {
+      "id": "PS-0789",
+      "author": "Pilot #BD5866",
+      "rating": 1,
+      "date": "2026-09-29",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "kharaab costomer support koi mail ka reply nhi aa raha mere dost ka payment nhi aa raha hai or costomer support se bhi koi madad nhi mil rahi hai"
+    },
+    {
+      "id": "PS-0268",
+      "author": "Pilot #DC0BE3",
+      "rating": 2,
+      "date": "2026-11-08",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "worst service, ate my full amount the TL also not done his job, zerooooo!!!! never ever going to refer anyone don't join this company"
+    },
+    {
+      "id": "PS-0693",
+      "author": "Pilot #13411B",
+      "rating": 1,
+      "date": "2026-10-06",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "main gadi ki service karvane Gaya usmein total add kiya lekin mera purana total hi kam kar raha tha uske bad mere paise cut Gaye"
+    },
+    {
+      "id": "PS-0625",
+      "author": "Pilot #A7493E",
+      "rating": 1,
+      "date": "2026-10-10",
+      "version": "9.2.6",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "hub_staff"
+      ],
+      "text": "bad experience all the staff r not helpfull every time asking for money and an any problem they r showing angry face"
+    },
+    {
+      "id": "PS-0737",
+      "author": "Pilot #CDF652",
+      "rating": 1,
+      "date": "2026-10-02",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "vest service please don't take this vehicle tl is not good and werst charging station please don't take this vehicle"
+    },
+    {
+      "id": "PS-0552",
+      "author": "Pilot #2733FF",
+      "rating": 1,
+      "date": "2026-10-16",
+      "version": "9.3.0",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "maine zypp ka scooty 17 September ko liya char service ke liye ja chuka hun fir bhi gadi sahi se nahi chal rahi hai"
+    },
+    {
+      "id": "PS-0118",
+      "author": "Pilot #21BB66",
+      "rating": 1,
+      "date": "2026-11-27",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "Banglore main sabse ghatiya agar koi rent ev hain wo hain, zypp, fraud. or fake reviews dene k liya bolte hain.."
+    },
+    {
+      "id": "PS-0648",
+      "author": "Pilot #64D202",
+      "rating": 2,
+      "date": "2026-10-08",
+      "version": "9.2.6",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "hub_staff"
+      ],
+      "text": "Swapping stations are very headache low battery available 2 to 3 hours waiting time it takes to swap a battery"
+    },
+    {
+      "id": "PS-0027",
+      "author": "Pilot #2CCF1B",
+      "rating": 1,
+      "date": "2026-12-04",
+      "version": "9.5.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "why your not upgrade mobile number future please try to understand our upgrade mobile number system please"
+    },
+    {
+      "id": "PS-0273",
+      "author": "Pilot #FF63A0",
+      "rating": 1,
+      "date": "2026-11-07",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "don't used zypp service .many many issues vehicle.big plenty no reason.TL behaviour very very bad talk"
+    },
+    {
+      "id": "PS-0298",
+      "author": "Pilot #2C62A9",
+      "rating": 1,
+      "date": "2026-11-03",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "Zipp's service is very poor. And no one responds at the Zipp store. Your time is going to be wasted"
+    },
+    {
+      "id": "PS-0711",
+      "author": "Pilot #4578E7",
+      "rating": 1,
+      "date": "2026-10-04",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "sabse 3 class service hai mera 3000 deposit bhi gya aur recharge bhi gya koi bhi zypp gaadi mat lo"
+    },
+    {
+      "id": "PS-0267",
+      "author": "Pilot #60DA69",
+      "rating": 1,
+      "date": "2026-11-08",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "west bike not rent used people plzzz the zypp bike rent 500 pey me the west zypp bike 😡😡😡😡😡😡😡😡😡😡"
+    },
+    {
+      "id": "PS-0227",
+      "author": "Pilot #3FBF0C",
+      "rating": 1,
+      "date": "2026-11-17",
+      "version": "9.4.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "Poor management. No responsibility in Zypp team in Working. No response against rider problems."
+    },
+    {
+      "id": "PS-0261",
+      "author": "Pilot #AE61F7",
+      "rating": 1,
+      "date": "2026-11-10",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap",
+        "vehicle_sos"
+      ],
+      "text": "bad service battery issues rent issues problem not shot out very poor service scooty very poor"
+    },
+    {
+      "id": "PS-0126",
+      "author": "Pilot #9FB7B1",
+      "rating": 1,
+      "date": "2026-11-26",
+      "version": "9.5.0",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "15 days me 7 days battery problem second ev bhi liya but wo bhi kharab sab se worst ev hai"
+    },
+    {
+      "id": "PS-0301",
+      "author": "Pilot #613D0C",
+      "rating": 1,
+      "date": "2026-11-03",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "ekdum ghatiya scooter dete hai na tyre sahi na shocker likege hai brek ek din fhel ho gaya"
+    },
+    {
+      "id": "PS-0002",
+      "author": "Pilot #D9F128",
+      "rating": 1,
+      "date": "2026-12-08",
+      "version": "9.5.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "\"You provide extremely poor service.\" More strong: \"Your service is absolutely pathetic.\""
+    },
+    {
+      "id": "PS-0220",
+      "author": "Pilot #B1B463",
+      "rating": 1,
+      "date": "2026-11-17",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "very very very very very very very very very very very bad condition in these scootyessss"
+    },
+    {
+      "id": "PS-0358",
+      "author": "Pilot #A76F74",
+      "rating": 1,
+      "date": "2026-10-29",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "very very bad maine vahan jama kra Diya to hi mere daily wallet me rupees - me dale rhi h"
+    },
+    {
+      "id": "PS-0798",
+      "author": "Pilot #898BEE",
+      "rating": 1,
+      "date": "2026-09-28",
+      "version": "9.2.2",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "faltu service TL kabibi call nehi urhatahe and battery and scooty ka vi bahot problem hai"
+    },
+    {
+      "id": "PS-0200",
+      "author": "Pilot #8CF39B",
+      "rating": 1,
+      "date": "2026-11-19",
+      "version": "9.4.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "no customer service they don't get respond to any repairs all 4 or 5 hand repair bikes"
+    },
+    {
+      "id": "PS-0461",
+      "author": "Pilot #5CBCED",
+      "rating": 1,
+      "date": "2026-10-22",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "app_kyc_otp",
+        "vehicle_sos"
+      ],
+      "text": "I am using this vehicle from four months but now the support team not working properly"
+    },
+    {
+      "id": "PS-0745",
+      "author": "Pilot #38E9DD",
+      "rating": 1,
+      "date": "2026-10-01",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "bilkul bekar company hai jo company jo sabse bekar company hai deposit aati Hai Bura"
+    },
+    {
+      "id": "PS-0642",
+      "author": "Pilot #3E8E80",
+      "rating": 1,
+      "date": "2026-10-09",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "app_kyc_otp",
+        "vehicle_sos"
+      ],
+      "text": "on/off issue throttle not working seat lock issue break issue overall vehicle issue"
+    },
+    {
+      "id": "PS-0394",
+      "author": "Pilot #AA0DB8",
+      "rating": 2,
+      "date": "2026-10-27",
+      "version": "9.3.7",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "very bed sarvice koi bhi mat lena zypp koi problem hone per help nahi karte ye log"
+    },
+    {
+      "id": "PS-0393",
+      "author": "Pilot #4BFFE3",
+      "rating": 1,
+      "date": "2026-10-27",
+      "version": "9.2.6",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "very bad experience with zypp EV and with support team experience also very bad"
+    },
+    {
+      "id": "PS-0591",
+      "author": "Pilot #C141D8",
+      "rating": 1,
+      "date": "2026-10-14",
+      "version": "9.3.0",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "one of the worst electric scooty rental app please don't get any bikes to ride"
+    },
+    {
+      "id": "PS-0182",
+      "author": "Pilot #E5DD45",
+      "rating": 1,
+      "date": "2026-11-23",
+      "version": "9.4.7",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "very bad experience..😡😡Service very bad...😡😡😡😡😡😡😡.... waiting..4,5,6,7 Hour.."
+    },
+    {
+      "id": "PS-0458",
+      "author": "Pilot #256FF3",
+      "rating": 1,
+      "date": "2026-10-22",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "very bed experience swip station almost down not received battry proper time"
+    },
+    {
+      "id": "PS-0011",
+      "author": "Pilot #926BC5",
+      "rating": 1,
+      "date": "2026-12-06",
+      "version": "9.5.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "bad service they are not solving issues in 1 day and still charging rent ."
+    },
+    {
+      "id": "PS-0084",
+      "author": "Pilot #2F9A0E",
+      "rating": 1,
+      "date": "2026-11-30",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "your hard earned money will be ruin for sure, these people are thieves"
+    },
+    {
+      "id": "PS-0351",
+      "author": "Pilot #26666A",
+      "rating": 1,
+      "date": "2026-10-30",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "its very bad service in this company & very bad vehicle candesion 🫥🫥"
+    },
+    {
+      "id": "PS-0581",
+      "author": "Pilot #37E762",
+      "rating": 1,
+      "date": "2026-10-15",
+      "version": "9.3.0",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "very bad experience rent very high and not available battery station"
+    },
+    {
+      "id": "PS-0259",
+      "author": "Pilot #57017B",
+      "rating": 1,
+      "date": "2026-11-10",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "bohut he faltu service hai koi v mat lena vai sab fasane ka kam hai"
+    },
+    {
+      "id": "PS-0772",
+      "author": "Pilot #7E32C2",
+      "rating": 1,
+      "date": "2026-10-01",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "bahut bekar service hai inki rider bahut hi zyada pareshan hota hai"
+    },
+    {
+      "id": "PS-0567",
+      "author": "Pilot #02AA56",
+      "rating": 1,
+      "date": "2026-10-16",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "ye pese lut ta he security ke pese vapis nahi karta he ye zypp"
+    },
+    {
+      "id": "PS-0398",
+      "author": "Pilot #2E9E25",
+      "rating": 1,
+      "date": "2026-10-26",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "very bad experience i suggest to my all friends please mat lo"
+    },
+    {
+      "id": "PS-0009",
+      "author": "Pilot #B31966",
+      "rating": 1,
+      "date": "2026-12-06",
+      "version": "9.5.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "I have too many problems in my ev and can't solve whyyy zypp"
+    },
+    {
+      "id": "PS-0100",
+      "author": "Pilot #2813D9",
+      "rating": 1,
+      "date": "2026-11-28",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "awful experience.. Hub se bahar 2.5km par bike band ho gayi"
+    },
+    {
+      "id": "PS-0557",
+      "author": "Pilot #8C74F1",
+      "rating": 1,
+      "date": "2026-10-16",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "very bad experience in rainy days not started and not off"
+    },
+    {
+      "id": "PS-0646",
+      "author": "Pilot #620964",
+      "rating": 1,
+      "date": "2026-10-08",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "hub_staff"
+      ],
+      "text": "bad experience and bad jaipur city hub and bad tecnician"
+    },
+    {
+      "id": "PS-0792",
+      "author": "Pilot #C5DF63",
+      "rating": 1,
+      "date": "2026-09-29",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "This bike quality is so poor and totally losing of money"
+    },
+    {
+      "id": "PS-0218",
+      "author": "Pilot #4465D3",
+      "rating": 1,
+      "date": "2026-11-17",
+      "version": "9.4.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "very worst service don't take bikes 2500 non refundable"
+    },
+    {
+      "id": "PS-0558",
+      "author": "Pilot #1A2504",
+      "rating": 1,
+      "date": "2026-10-16",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "No Bike Good Condition No Side Mirror And Uncomfortable"
+    },
+    {
+      "id": "PS-0597",
+      "author": "Pilot #7909AA",
+      "rating": 1,
+      "date": "2026-10-14",
+      "version": "9.3.0",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "bhaut bekar batry nahi milha h 3 4 ghanta rukna parta h"
+    },
+    {
+      "id": "PS-0387",
+      "author": "Pilot #8CD0BA",
+      "rating": 1,
+      "date": "2026-10-28",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "how many time have updated we don't have another works"
+    },
+    {
+      "id": "PS-0185",
+      "author": "Pilot #2927E1",
+      "rating": 1,
+      "date": "2026-11-22",
+      "version": "9.4.7",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "Service is not good bas service in bike repair in hub"
+    },
+    {
+      "id": "PS-0235",
+      "author": "Pilot #CA2C3B",
+      "rating": 1,
+      "date": "2026-11-15",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "wrongly rent deduction and no one supporting system."
+    },
+    {
+      "id": "PS-0281",
+      "author": "Pilot #F51347",
+      "rating": 1,
+      "date": "2026-11-05",
+      "version": "9.4.1",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "don't take this vechile..waste i faced lot of issues"
+    },
+    {
+      "id": "PS-0488",
+      "author": "Pilot #739448",
+      "rating": 1,
+      "date": "2026-10-20",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "worst service always ask for extra money from rider"
+    },
+    {
+      "id": "PS-0078",
+      "author": "Pilot #357074",
+      "rating": 1,
+      "date": "2026-11-30",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "lo balence ka ye charj faltu hai ye galt karte hai"
+    },
+    {
+      "id": "PS-0779",
+      "author": "Pilot #E605FE",
+      "rating": 2,
+      "date": "2026-09-30",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "app_kyc_otp"
+      ],
+      "text": "kitne bar update karaogi bhai din hapte me 10 bar"
+    },
+    {
+      "id": "PS-0045",
+      "author": "Pilot #C8B257",
+      "rating": 1,
+      "date": "2026-12-02",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit"
+      ],
+      "text": "not received payment for zepto from zypp tagging"
+    },
+    {
+      "id": "PS-0247",
+      "author": "Pilot #30B51E",
+      "rating": 1,
+      "date": "2026-11-12",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "very very very very very very bad don't rent ev"
+    },
+    {
+      "id": "PS-0366",
+      "author": "Pilot #5B8FD0",
+      "rating": 1,
+      "date": "2026-10-28",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "hub_staff"
+      ],
+      "text": "worst and fraud bad behaviour challbaaz company"
+    },
+    {
+      "id": "PS-0338",
+      "author": "Pilot #8C7D48",
+      "rating": 1,
+      "date": "2026-10-31",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "bad experience☹️ and bike is bad experience so"
+    },
+    {
+      "id": "PS-0487",
+      "author": "Pilot #A7C76E",
+      "rating": 1,
+      "date": "2026-10-20",
+      "version": "9.3.2",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "battery_swap"
+      ],
+      "text": "very bad too much 😕😕😕😕😕😕 extra money charge 😭"
+    },
+    {
+      "id": "PS-0746",
+      "author": "Pilot #6F6EE4",
+      "rating": 1,
+      "date": "2026-10-01",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "swaping bad take more time station hyderabad"
+    },
+    {
+      "id": "PS-0778",
+      "author": "Pilot #D25B49",
+      "rating": 1,
+      "date": "2026-09-30",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "very bad service very bad employee behaviour"
+    },
+    {
+      "id": "PS-0623",
+      "author": "Pilot #77B625",
+      "rating": 1,
+      "date": "2026-10-10",
+      "version": "9.2.6",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap",
+        "hub_staff"
+      ],
+      "text": "battery swapping getting long waiting hours"
+    },
+    {
+      "id": "PS-0005",
+      "author": "Pilot #10E8A7",
+      "rating": 1,
+      "date": "2026-12-07",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "wallet_deposit",
+        "vehicle_sos"
+      ],
+      "text": "bad service bike rentals fraud with riders"
+    },
+    {
+      "id": "PS-0477",
+      "author": "Pilot #4BD3A2",
+      "rating": 1,
+      "date": "2026-10-21",
+      "version": "9.3.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "gaadi acchi nahi hai bahut dokha dete hai"
+    },
+    {
+      "id": "PS-0234",
+      "author": "Pilot #AEF215",
+      "rating": 1,
+      "date": "2026-11-15",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "koi mat Lena battery nhi milti 4 hour tk"
+    },
+    {
+      "id": "PS-0069",
+      "author": "Pilot #6BE273",
+      "rating": 1,
+      "date": "2026-12-01",
+      "version": "9.5.3",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "mat lo bhai log bekar hain chor company"
+    },
+    {
+      "id": "PS-0691",
+      "author": "Pilot #DE0334",
+      "rating": 1,
+      "date": "2026-10-06",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "bad and worst thing in life ignore this"
+    },
+    {
+      "id": "PS-0359",
+      "author": "Pilot #A7EA4D",
+      "rating": 1,
+      "date": "2026-10-29",
+      "version": "Unknown",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "verry bad support by team and helpline"
+    },
+    {
+      "id": "PS-0386",
+      "author": "Pilot #6BE4CB",
+      "rating": 1,
+      "date": "2026-10-28",
+      "version": "9.3.9",
+      "thumbs_up": 0,
+      "themes": [
+        "battery_swap"
+      ],
+      "text": "stating problem battery stock any time"
+    },
+    {
+      "id": "PS-0788",
+      "author": "Pilot #9C6C2C",
+      "rating": 1,
+      "date": "2026-09-29",
+      "version": "9.2.2",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos"
+      ],
+      "text": "khaarb suport service no problem solve"
+    },
+    {
+      "id": "PS-0616",
+      "author": "Pilot #D07303",
+      "rating": 1,
+      "date": "2026-10-12",
+      "version": "9.2.6",
+      "thumbs_up": 0,
+      "themes": [
+        "hub_staff"
+      ],
+      "text": "bad experience (workers were so rude)"
+    },
+    {
+      "id": "PS-0800",
+      "author": "Pilot #273BB1",
+      "rating": 1,
+      "date": "2026-09-28",
+      "version": "9.2.2",
+      "thumbs_up": 0,
+      "themes": [
+        "vehicle_sos",
+        "hub_staff"
+      ],
+      "text": "vehicle service worst TL service best"
+    },
+    {
+      "id": "PS-0780",
+      "author": "Pilot #2D86DD",
+      "rating": 1,
+      "date": "2026-09-30",
+      "version": "9.2.5",
+      "thumbs_up": 0,
+      "themes": [
+        "other"
+      ],
+      "text": "buttery not available for any stion"
+    }
+  ]
+}
