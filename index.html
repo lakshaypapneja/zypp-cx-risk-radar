@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zypp Pilot &amp; Hub Friction Radar — Executive Public-Data Audit</title>
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <title>Zypp Pilot App Friction Radar — Live Play Store Executive Audit</title>
   <link rel="stylesheet" href="assets/styles.css" />
 </head>
 <body>
@@ -13,15 +12,14 @@
       <div class="brand-block">
         <h1>
           <span class="brand-dot"></span>
-          Zypp Pilot &amp; Hub Friction Radar
+          Zypp Pilot App Friction Radar
         </h1>
         <p class="brand-sub">
-          Public-data CX &amp; Fleet Utilization Leakage Audit for <strong>Zypp Electric</strong> Leadership · Prepared by Lakshay Papneja
+          100% Live Public Play Store Audit (<code>com.zyppdelivery</code>) for <strong>Zypp Electric</strong> Leadership · Prepared by Lakshay Papneja
         </p>
       </div>
       <div class="topbar-actions">
         <span id="badge-playstore" class="badge badge-live">Play Store: Loading…</span>
-        <span id="badge-hubs" class="badge badge-sample">NCR Hubs: Loading…</span>
         <button class="btn btn-primary" onclick="window.print()">Download PDF Summary</button>
       </div>
     </div>
@@ -30,33 +28,32 @@
   <div class="disclaimer">
     <div class="disclaimer-inner">
       <span>
-        <strong>Independent Public-Data Analysis:</strong> Not affiliated with, sponsored by, or endorsed by Zypp Electric (BycyShare Technologies Pvt. Ltd.). All reviewer handles anonymised &amp; PII redacted.
+        <strong>Independent Public-Data Analysis:</strong> 100% live Google Play Store data — no synthetic/sample records. Not affiliated with or endorsed by Zypp Electric (BycyShare Technologies Pvt. Ltd.). Reviewer handles anonymised &amp; PII redacted.
       </span>
       <span>
         Verified Zypp Support: <strong>011-41071407</strong> · <a href="mailto:help@zypp.app">help@zypp.app</a> ·
-        <a href="https://play.google.com/store/apps/details?id=com.zyppdelivery" target="_blank" rel="noopener">com.zyppdelivery</a>
+        <a href="https://play.google.com/store/apps/details?id=com.zyppdelivery" target="_blank" rel="noopener">Play Store Listing</a>
       </span>
     </div>
   </div>
 
   <nav class="tabs-wrap" aria-label="Dashboard Sections">
     <div class="tabs">
-      <button class="tab-btn active" data-tab="app">1. Zypp Pilot App Friction (Live)</button>
-      <button class="tab-btn" data-tab="hubs">2. Gurgaon &amp; NCR Hub Audit</button>
-      <button class="tab-btn" data-tab="cross">3. Cross-Channel &amp; Fleet Impact</button>
-      <button class="tab-btn" data-tab="fixes">4. Top 5 Quick Fixes + Interactive Previews</button>
+      <button class="tab-btn active" data-tab="overview">1. Executive Overview &amp; Pain Themes</button>
+      <button class="tab-btn" data-tab="reviews">2. Live 1★–2★ Rider Reviews Explorer</button>
+      <button class="tab-btn" data-tab="fixes">3. Top 5 Data-Backed Fixes</button>
     </div>
   </nav>
 
   <main class="container">
-    <!-- TAB 1: LIVE PLAY STORE AUDIT -->
-    <section id="tab-app" class="tab-panel active">
+    <!-- TAB 1: EXECUTIVE OVERVIEW & PAIN THEMES -->
+    <section id="tab-overview" class="tab-panel active">
       <div class="section-header">
         <div>
           <h2>Zypp Pilot App Friction (<code>com.zyppdelivery</code>)</h2>
           <p id="app-subtitle">Live public Google Play Store reviews classified into operational rider churn drivers.</p>
         </div>
-        <span class="badge badge-light-live" id="app-updated-pill">Live Public Data</span>
+        <span class="badge badge-light-live" id="app-updated-pill">100% Live Public Data</span>
       </div>
 
       <div class="insight-banner" id="headline-gap-banner">
@@ -71,172 +68,104 @@
       <div class="grid-2">
         <div class="card">
           <h3>Monthly Rating &amp; 1★ Surge Trend</h3>
-          <p class="card-sub">Average rating (green) vs. 1★ share % (red) across recent active months, annotated with dominant app version.</p>
+          <p class="card-sub">Average rating (green line) vs. 1★ share % (red bars) across recent months, labelled with dominant app version.</p>
           <div class="chart-box"><canvas id="chart-monthly"></canvas></div>
         </div>
         <div class="card">
           <h3>5 Rider Pain Themes (1★–2★ Reviews)</h3>
-          <p class="card-sub">Direct mentions in low-star Play Store reviews. One review can flag multiple issues.</p>
+          <p class="card-sub">Direct mentions in low-star Play Store reviews. One review can flag multiple operational issues.</p>
           <div class="chart-box"><canvas id="chart-themes"></canvas></div>
         </div>
       </div>
 
-      <div class="card">
-        <h3>App Version Release Impact</h3>
-        <p class="card-sub">Most reviewed recent versions of <code>com.zyppdelivery</code> showing where 1★ friction spiked or improved.</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>App Version</th>
-                <th>Sample Reviews</th>
-                <th>Avg Rating</th>
-                <th>1★ Share %</th>
-                <th>Status</th>
-              </tr>
-            </thead>
-            <tbody id="version-table-body"></tbody>
-          </table>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Star Rating Distribution (Latest 800 Reviews)</h3>
+          <p class="card-sub">Bimodal split — riders are either happy (5★) or hit a severe operational blocker (1★).</p>
+          <div class="chart-box"><canvas id="chart-stars"></canvas></div>
+        </div>
+        <div class="card">
+          <h3>App Version Release Impact</h3>
+          <p class="card-sub">Most reviewed recent versions of <code>com.zyppdelivery</code> showing where 1★ friction spiked or improved.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Version</th>
+                  <th>Reviews</th>
+                  <th>Avg ★</th>
+                  <th>1★ Share</th>
+                  <th>Signal</th>
+                </tr>
+              </thead>
+              <tbody id="version-table-body"></tbody>
+            </table>
+          </div>
         </div>
       </div>
 
       <div class="card">
-        <h3>Live Anonymised 1★–2★ Rider Reviews</h3>
-        <p class="card-sub">Filter by pain theme or search keywords (e.g., <em>deposit, battery, swap, OTP, Gurgaon, brake</em>).</p>
+        <h3>Pain Theme Breakdown &amp; Fleet Utilization Leakage</h3>
+        <p class="card-sub">How each Play Store complaint cluster translates directly into idle scooters and lost daily rentals.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Pain Theme</th>
+                <th>1★–2★ Mentions</th>
+                <th>% of Low-Star</th>
+                <th>Fleet Utilization Impact</th>
+              </tr>
+            </thead>
+            <tbody id="theme-impact-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: LIVE RIDER REVIEWS EXPLORER -->
+    <section id="tab-reviews" class="tab-panel">
+      <div class="section-header">
+        <div>
+          <h2>Live Anonymised 1★–2★ Rider Reviews</h2>
+          <p>Search and filter real rider complaints pulled directly from Google Play (all names anonymised, phone numbers/IDs redacted).</p>
+        </div>
+        <span id="quote-count-label" class="badge badge-light-live">0 quotes</span>
+      </div>
+
+      <div class="card">
         <div class="filter-bar">
-          <input type="text" id="quote-search" class="input" placeholder="Search rider complaints (e.g., refund, battery, swap, support)…" />
+          <input type="text" id="quote-search" class="input" placeholder="Search rider complaints (e.g., refund, deposit, battery, swap, support, hub, brake)…" />
           <select id="quote-theme-filter" class="select">
             <option value="all">All Pain Themes</option>
           </select>
-          <span id="quote-count-label" class="badge badge-light-live">0 quotes</span>
+          <select id="quote-version-filter" class="select">
+            <option value="all">All App Versions</option>
+          </select>
         </div>
         <div class="quotes-grid" id="quotes-list"></div>
       </div>
     </section>
 
-    <!-- TAB 2: GURGAON & NCR HUB AUDIT -->
-    <section id="tab-hubs" class="tab-panel">
-      <div class="section-header">
-        <div>
-          <h2>Gurgaon &amp; Delhi-NCR Hub Audit</h2>
-          <p>30-hub operational trust &amp; swap-station coverage radar across Gurgaon, Delhi, Noida, Faridabad, and Ghaziabad.</p>
-        </div>
-        <span class="badge badge-light-sample" id="hub-source-pill">Sample Dataset (Set GOOGLE_PLACES_API_KEY for Live)</span>
-      </div>
-
-      <div class="pill-row" id="city-filter-pills"></div>
-      <div class="kpi-grid" id="hub-kpis"></div>
-
-      <div class="card">
-        <h3>Interactive NCR Hub &amp; Swap-Gap Map</h3>
-        <p class="card-sub">Pin color shows 1★ complaint density: <strong style="color:#dc2626">Red (&ge;50%)</strong> · <strong style="color:#d97706">Amber (35–49%)</strong> · <strong style="color:#008f3f">Green (&lt;35%)</strong>. Click any pin for hub details.</p>
-        <div id="hub-map"></div>
-      </div>
-
-      <div class="card">
-        <h3>Bottom 15 NCR Hubs by 1★ Complaint Density</h3>
-        <p class="card-sub">Priority hubs where swap gaps, wrong phone listings, or handover delays leak fleet utilization.</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Hub &amp; Pin Code</th>
-                <th>City</th>
-                <th>Rating</th>
-                <th>1★ Density</th>
-                <th>Swap Coverage</th>
-                <th>Listing Flags</th>
-                <th>Primary Issue</th>
-              </tr>
-            </thead>
-            <tbody id="bottom-hubs-body"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 3: CROSS-CHANNEL & FLEET IMPACT -->
-    <section id="tab-cross" class="tab-panel">
-      <div class="section-header">
-        <div>
-          <h2>Cross-Channel Complaints &amp; Fleet Utilization Leakage</h2>
-          <p>Connecting digital Play Store friction with on-ground NCR hub bottlenecks — and what each costs in idle EVs.</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <h3>App 1★ Mentions vs. NCR Hubs Where Theme Is #1 Issue</h3>
-        <p class="card-sub">Side-by-side view of digital vs. physical hub pain points.</p>
-        <div class="chart-box"><canvas id="chart-cross"></canvas></div>
-      </div>
-
-      <div id="cross-themes-container"></div>
-    </section>
-
-    <!-- TAB 4: TOP 5 QUICK FIXES + INTERACTIVE PREVIEWS -->
+    <!-- TAB 3: TOP 5 DATA-BACKED FIXES -->
     <section id="tab-fixes" class="tab-panel">
       <div class="section-header">
         <div>
-          <h2>Top 5 Quick Fixes + Interactive Product Previews (The Cure)</h2>
-          <p>Concrete 30-day fixes mapped directly to the highest-frequency rider complaints — with 2 clickable prototypes below.</p>
+          <h2>Top 5 Data-Backed Quick Fixes</h2>
+          <p>Prioritised 30-day actions mapped directly to the highest-volume 1★ themes in the Zypp Pilot Play Store data.</p>
         </div>
       </div>
 
       <div class="fixes-grid" id="quick-fixes-grid"></div>
-
-      <div class="grid-2">
-        <!-- INTERACTIVE PREVIEW A: HINDI WHATSAPP RIDER BOT -->
-        <div class="card">
-          <h3>Preview A: 1-Tap Hindi WhatsApp Rider Bot</h3>
-          <p class="card-sub">Solves <em>App Freeze / Slow SOS / Rental Renewal</em> complaints without forcing riders through a crashed app mid-shift. Try clicking a button below:</p>
-
-          <div class="wa-shell">
-            <div class="wa-header">
-              <div>
-                <div class="wa-title">Zypp Pilot Saathi (WhatsApp Bot)</div>
-                <div class="wa-status">Online · 24×7 Hindi / Hinglish Support Prototype</div>
-              </div>
-              <button class="btn" style="background:rgba(255,255,255,0.16);color:#fff;padding:5px 10px;font-size:0.74rem;" id="wa-reset-btn">Reset</button>
-            </div>
-            <div class="wa-messages" id="wa-messages"></div>
-            <div class="wa-actions" id="wa-actions">
-              <button class="wa-btn" data-flow="breakdown">1. गाड़ी खराब (Breakdown SOS)</button>
-              <button class="wa-btn" data-flow="swap">2. नज़दीकी Swap Station</button>
-              <button class="wa-btn" data-flow="renew">3. Weekly Rent UPI Renewal</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- INTERACTIVE PREVIEW B: GURGAON PIN-CODE SWAP & HUB CHECKER -->
-        <div class="card">
-          <h3>Preview B: Gurgaon &amp; NCR Pin-Code Swap Finder</h3>
-          <p class="card-sub">Public web tool (no app login required) that exposes swap-coverage gaps for Ops and doubles as a rider lead-gen &amp; savings hook.</p>
-
-          <div class="filter-bar" style="margin-bottom:8px;">
-            <input type="text" id="pin-input" class="input" maxlength="6" placeholder="Enter NCR Pin Code (e.g., 122001, 122015, 110020)…" value="122015" />
-            <button class="btn btn-primary" id="pin-check-btn">Check Coverage</button>
-          </div>
-          <div class="pill-row" id="pin-quick-chips" style="margin-bottom:10px;">
-            <button class="pill active" data-pin="122015">122015 · Udyog Vihar</button>
-            <button class="pill" data-pin="122001">122001 · Sector 14 GGN</button>
-            <button class="pill" data-pin="122011">122011 · Sec 56 (Gap)</button>
-            <button class="pill" data-pin="122052">122052 · Manesar (Gap)</button>
-            <button class="pill" data-pin="201301">201301 · Noida Sec 63</button>
-            <button class="pill" data-pin="110059">110059 · Uttam Nagar</button>
-          </div>
-          <div id="pin-result" class="pin-result"></div>
-        </div>
-      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <span id="footer-meta">Generated from public data · Prepared by Lakshay Papneja</span>
-    <span>Independent public-data prototype for Zypp Electric executive review.</span>
+    <span id="footer-meta">Generated from live public Play Store data · Prepared by Lakshay Papneja</span>
+    <span>Independent public-data audit for Zypp Electric leadership review.</span>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="assets/app.js"></script>
 </body>
 </html>
